@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebContextManager">
+    <option name="state">
+      <map>
+        <entry key="file://$PROJECT_DIR$/keshe/web/view/query.jsp" value="file://$PROJECT_DIR$/keshe/web/view" />
+        <entry key="file://$PROJECT_DIR$/keshe/web/view/quiz.jsp" value="file://$PROJECT_DIR$/keshe/web/view" />
+        <entry key="file://$PROJECT_DIR$/keshe/web/view/result.jsp" value="file://$PROJECT_DIR$/keshe/web/view" />
+      </map>
+    </option>
+  </component>
+</project>
